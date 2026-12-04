@@ -1,4 +1,8 @@
-# Sistema Beniwood: como colocar no ar
+# Sistema Beniwood
+
+No ar em: https://beniwood-gestao.vercel.app/
+
+## Como foi colocado no ar
 
 O sistema tem duas partes:
 - **Supabase** guarda os dados (projetos, orçamentos, equipe, despesas) e os documentos da equipe, e cuida do login dos sócios.
